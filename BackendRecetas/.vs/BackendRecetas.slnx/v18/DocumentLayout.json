@@ -1,0 +1,388 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Plataforma de Recetas\\BackendRecetas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\modelo\\recetas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\modelo\\recetas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\capa resepositorio\\usuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\capa resepositorio\\usuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\capa servicio\\autenticacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\capa servicio\\autenticacionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\capa servicio\\iautenticacionservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\capa servicio\\iautenticacionservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\modelo\\checkautenticacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\modelo\\checkautenticacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\modelo\\niveldificultad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\modelo\\niveldificultad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\modelo\\dtos\\registrousuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\modelo\\dtos\\registrousuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\modelo\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\modelo\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\capa resepositorio\\iusariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\capa resepositorio\\iusariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\capa resepositorio\\irecetarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\capa resepositorio\\irecetarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\modelo\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\modelo\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\capa resepositorio\\recetarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\capa resepositorio\\recetarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\capa servicio\\recetaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\capa servicio\\recetaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\capa servicio\\irecetaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\capa servicio\\irecetaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\backendrecetas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\backendrecetas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\capa presentacion\\recetacontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\capa presentacion\\recetacontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\capa presentacion\\autenticacioncontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\capa presentacion\\autenticacioncontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|d:\\plataforma de recetas\\backendrecetas\\backendrecetas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0D171D-CCE3-126D-0C3E-B3C8075F9A86}|BackendRecetas\\BackendRecetas.csproj|solutionrelative:backendrecetas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{be4d7042-ba3f-11d2-840e-00c04f9902c1}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AutenticacionService.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Servicio\\AutenticacionService.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Capa Servicio\\AutenticacionService.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Servicio\\AutenticacionService.cs",
+              "RelativeToolTip": "BackendRecetas\\Capa Servicio\\AutenticacionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:09:30.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAutenticacionServicio.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Servicio\\IAutenticacionServicio.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Capa Servicio\\IAutenticacionServicio.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Servicio\\IAutenticacionServicio.cs",
+              "RelativeToolTip": "BackendRecetas\\Capa Servicio\\IAutenticacionServicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T04:08:18.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRecetaRepositorio.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Resepositorio\\IRecetaRepositorio.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Capa Resepositorio\\IRecetaRepositorio.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Resepositorio\\IRecetaRepositorio.cs",
+              "RelativeToolTip": "BackendRecetas\\Capa Resepositorio\\IRecetaRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T04:07:38.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CheckAutenticacion.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Modelo\\CheckAutenticacion.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Modelo\\CheckAutenticacion.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Modelo\\CheckAutenticacion.cs",
+              "RelativeToolTip": "BackendRecetas\\Modelo\\CheckAutenticacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:14:19.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NivelDificultad.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Modelo\\NivelDificultad.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Modelo\\NivelDificultad.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Modelo\\NivelDificultad.cs",
+              "RelativeToolTip": "BackendRecetas\\Modelo\\NivelDificultad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T03:55:14.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Recetas.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Modelo\\Recetas.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Modelo\\Recetas.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Modelo\\Recetas.cs",
+              "RelativeToolTip": "BackendRecetas\\Modelo\\Recetas.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA1wBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T03:37:52.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioRepositorio.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Resepositorio\\UsuarioRepositorio.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Capa Resepositorio\\UsuarioRepositorio.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Resepositorio\\UsuarioRepositorio.cs",
+              "RelativeToolTip": "BackendRecetas\\Capa Resepositorio\\UsuarioRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:02:12.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegistroUsuarioDTO.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Modelo\\DTOs\\RegistroUsuarioDTO.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Modelo\\DTOs\\RegistroUsuarioDTO.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Modelo\\DTOs\\RegistroUsuarioDTO.cs",
+              "RelativeToolTip": "BackendRecetas\\Modelo\\DTOs\\RegistroUsuarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:18:51.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUsarioRepositorio.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Resepositorio\\IUsarioRepositorio.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Capa Resepositorio\\IUsarioRepositorio.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Resepositorio\\IUsarioRepositorio.cs",
+              "RelativeToolTip": "BackendRecetas\\Capa Resepositorio\\IUsarioRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:01:12.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Modelo\\DTOs\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Modelo\\DTOs\\LoginDTO.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Modelo\\DTOs\\LoginDTO.cs",
+              "RelativeToolTip": "BackendRecetas\\Modelo\\DTOs\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:16:06.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Modelo\\Usuario.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Modelo\\Usuario.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Modelo\\Usuario.cs",
+              "RelativeToolTip": "BackendRecetas\\Modelo\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T03:37:31.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RecetaRepositorio.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Resepositorio\\RecetaRepositorio.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Capa Resepositorio\\RecetaRepositorio.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Resepositorio\\RecetaRepositorio.cs",
+              "RelativeToolTip": "BackendRecetas\\Capa Resepositorio\\RecetaRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:06:15.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RecetaService.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Servicio\\RecetaService.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Capa Servicio\\RecetaService.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Servicio\\RecetaService.cs",
+              "RelativeToolTip": "BackendRecetas\\Capa Servicio\\RecetaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T03:12:33.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IRecetaService.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Servicio\\IRecetaService.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Capa Servicio\\IRecetaService.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Servicio\\IRecetaService.cs",
+              "RelativeToolTip": "BackendRecetas\\Capa Servicio\\IRecetaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T03:28:43.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BackendRecetas.csproj",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\BackendRecetas.csproj",
+              "RelativeDocumentMoniker": "BackendRecetas\\BackendRecetas.csproj",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\BackendRecetas.csproj",
+              "RelativeToolTip": "BackendRecetas\\BackendRecetas.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T03:36:38.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RecetaControl.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Presentacion\\RecetaControl.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Capa Presentacion\\RecetaControl.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Presentacion\\RecetaControl.cs",
+              "RelativeToolTip": "BackendRecetas\\Capa Presentacion\\RecetaControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T03:07:41.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AutenticacionControl.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Presentacion\\AutenticacionControl.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Capa Presentacion\\AutenticacionControl.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Capa Presentacion\\AutenticacionControl.cs",
+              "RelativeToolTip": "BackendRecetas\\Capa Presentacion\\AutenticacionControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T03:07:16.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "BackendRecetas\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T03:10:39.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\WeatherForecast.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\WeatherForecast.cs",
+              "RelativeToolTip": "BackendRecetas\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T03:10:19.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Program.cs",
+              "RelativeDocumentMoniker": "BackendRecetas\\Program.cs",
+              "ToolTip": "D:\\Plataforma de Recetas\\BackendRecetas\\BackendRecetas\\Program.cs",
+              "RelativeToolTip": "BackendRecetas\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T03:09:48.325Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1735,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

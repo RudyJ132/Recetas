@@ -1,0 +1,15 @@
+*
+{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;}
+
+body{
+background-color: #F8F9FA}
+.slick-slide {
+  padding: 0 8px;
+}
+.slick-prev:before,
+.slick-next:before {
+  color: black;
+}
